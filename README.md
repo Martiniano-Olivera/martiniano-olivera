@@ -6,12 +6,12 @@ I am a front end developer from Argentina
 ## Connect with me
 
 <a href="https://www.linkedin.com/in/martiniano-olivera/">
-<!-- <img align="left" alt="Martiniano Olivera LinkedIN" width="22px" src="https://icongr.am/fontawesome/linkedin.svg?size=128&color=70c8ff" /> -->
-
 <img width="24" height="24" alt="Martiniano Olivera LinkedIn" src="https://github.com/user-attachments/assets/21fc25d6-085c-40ea-b021-a25652a61b73" />
-
-  
 </a>
+<a href="https://www.martiniano-olivera.com.ar">
+<img width="512" height="512" alt="Portfolio personal" src="https://github.com/user-attachments/assets/116d8493-97ab-4f85-942f-d3aade350ada" />
+</a>
+
 <br>
 
 ## Languages and Tools
